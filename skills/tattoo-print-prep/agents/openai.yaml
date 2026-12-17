@@ -1,0 +1,4 @@
+interface:
+  display_name: "纹身贴制图与印刷排版"
+  short_description: "按尺寸表批量制作无编码图、镜像编码图、双尺寸图和标准画布产品图"
+  default_prompt: "使用 $tattoo-print-prep 按尺寸表预检这批纹身贴，再按要求输出印刷文件、尺寸图和标准画布。"
